@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: sanya-mining-api
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: JWT_SECRET
+        value: sanya-mining-secret
+      - key: DB_PATH
+        value: ./database/cunzheng.sqlite
